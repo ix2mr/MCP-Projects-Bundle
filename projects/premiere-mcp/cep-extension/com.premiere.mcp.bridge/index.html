@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Premiere MCP Bridge</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #1e1e1e;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 14px;
+            font-size: 13px;
+        }
+        h2 { margin: 0 0 10px 0; font-size: 15px; color: #9999ff; }
+        .row { margin-bottom: 8px; }
+        .badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 12px;
+        }
+        .online { background: #1e4620; color: #7ee787; }
+        .offline { background: #5a1e1e; color: #ff7b72; }
+        button {
+            background: #3a3a3a;
+            color: #fff;
+            border: 1px solid #555;
+            border-radius: 4px;
+            padding: 5px 10px;
+            cursor: pointer;
+            margin-right: 6px;
+        }
+        button:hover { background: #4a4a4a; }
+        #log {
+            margin-top: 10px;
+            background: #141414;
+            border: 1px solid #333;
+            border-radius: 4px;
+            padding: 8px;
+            height: 110px;
+            overflow-y: auto;
+            font-family: Consolas, monospace;
+            font-size: 11px;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <h2>Premiere MCP Bridge</h2>
+    <div class="row">
+        Status: <span id="status" class="badge offline">Starting...</span>
+    </div>
+    <div class="row">
+        Endpoint: <code id="endpoint">http://127.0.0.1:8787</code>
+    </div>
+    <div class="row">
+        <button id="btnRestart">Restart Bridge</button>
+        <button id="btnClear">Clear Log</button>
+    </div>
+    <div id="log"></div>
+
+    <script src="./js/CSInterface.js"></script>
+    <script src="./js/panel.js"></script>
+</body>
+</html>

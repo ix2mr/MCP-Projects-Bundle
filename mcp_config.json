@@ -1,0 +1,55 @@
+{
+  "mcpServers": {
+    "illustrator": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "illustrator-mcp-server@latest"]
+    },
+    "figma": {
+      "serverUrl": "https://mcp.figma.com/mcp"
+    },
+    "photoshop": {
+      "command": "C:\\Users\\Admin\\.local\\bin\\uvx.exe",
+      "args": ["photoshop-mcp-server"]
+    },
+    "esa-snap": {
+      "command": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\esa-snap-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\esa-snap-mcp\\server.py"],
+      "env": {
+        "SNAP_GPT_PATH": "C:\\Program Files\\esa-snap\\bin\\gpt.exe"
+      }
+    },
+    "arcgis-pro": {
+      "command": "C:\\Users\\Admin\\.local\\bin\\uv.exe",
+      "args": [
+        "--directory",
+        "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\MCP-ArcGISPro",
+        "run",
+        "arcgis_mcp_server.py"
+      ]
+    },
+    "arcmap": {
+      "command": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\arcmap-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\arcmap-mcp\\server.py"],
+      "env": {
+        "ARCMAP_PYTHON_PATH": "C:\\Python27\\ArcGIS10.8\\python.exe"
+      }
+    },
+    "window-capture": {
+      "command": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\window-capture-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\window-capture-mcp\\server.py"]
+    },
+    "premiere": {
+      "command": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\premiere-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\premiere-mcp\\server.py"],
+      "env": {
+        "PREMIERE_MCP_PORT": "8787"
+      }
+    },
+    "browse": {
+      "command": "C:\\Users\\Admin\\.local\\bin\\browse.exe",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
